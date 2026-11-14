@@ -230,6 +230,11 @@
             document.getElementById('pixPaymentArea').classList.remove('hidden');
         }
 
+        function copyPix() {
+            navigator.clipboard.writeText("116c6467-47ad-4926-a224-8c5c9c24d66b");
+            alert("Chave PIX copiada! Abra o app do seu banco e cole na opção PIX Copia e Cola.");
+        }
+
         function payWithCard() {
             fetch('/api/checkout-renas', { method: 'POST' })
             .then(res => res.json())

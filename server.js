@@ -41,11 +41,11 @@ app.get('/brilhou', (req, res) => {
     res.sendFile(path.join(__dirname, 'public', 'brilhou.html'));
 });
 const CATALOGO_NATAL = {
-    'renas': {
-        nome: 'Kit Família de Renas Iluminadas LED (3 Peças)',
-        descricao: 'Armação reforçada em metal branco, laços vermelhos e micro-LEDs bivolt.',
-        preco: 4990 // R$ 49,90
-    },
+'renas': {
+    nome: 'Kit Família de Renas Iluminadas LED (3 Peças)',
+    descricao: 'Armação reforçada em metal branco, laços vermelhos e micro-LEDs bivolt.',
+    preco: 19990 // R$ 199,90
+},
     'arvore-luxo': {
         nome: 'Árvore de Natal 1,50m Super Luxo (Super Black Friday)',
         descricao: 'Pinheiro tradicional verde denso de 1,50m com base reforçada.',
